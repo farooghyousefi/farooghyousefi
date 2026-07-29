@@ -4,6 +4,32 @@ Berlin-based IT Engineer focused on Automation, Modern Workplace and Cloud infra
 
 I bring several years of Enterprise IT experience from regulated Modern Workplace and inhouse IT environments. My work combines Windows and Microsoft 365 operations, endpoint lifecycle processes, identity and access topics, ITSM workflows and practical automation.
 
+## Featured Public Projects
+
+### Portfolio
+
+Professional portfolio website aligned with my current profile: Automation, Modern Workplace, Cloud and Enterprise IT experience.
+
+- Website: [farooghyousefi.com](https://farooghyousefi.com)
+- Repository: [portfolio](https://github.com/farooghyousefi/portfolio)
+- Focus: HTML, CSS, JavaScript, responsive UI, multilingual content, recruiter-facing positioning
+
+### LifePilot
+
+AWS-first personal administration assistant with serverless architecture, infrastructure documentation and practical cloud learning focus.
+
+- Live app: [lifepilot.farooghyousefi.com](https://lifepilot.farooghyousefi.com)
+- Repository: [lifepilot](https://github.com/farooghyousefi/lifepilot)
+- Focus: AWS, serverless, TypeScript, infrastructure documentation, cloud learning
+
+### BudgetUp
+
+Local-first private finance dashboard for tracking income, expenses, assets, debts and family budgets.
+
+- Live app: [budget.farooghyousefi.com](https://budget.farooghyousefi.com)
+- Repository: [budget-app](https://github.com/farooghyousefi/budget-app)
+- Focus: local-first web app, JavaScript, personal finance workflows, privacy-conscious data handling
+
 ## Current Positioning
 
 - IT Engineer with Enterprise IT and Modern Workplace background
@@ -47,26 +73,12 @@ I bring several years of Enterprise IT experience from regulated Modern Workplac
 - Docker, Kubernetes, Jenkins and CI/CD
 - Monitoring and cloud infrastructure fundamentals
 
-## Selected Projects
+## Public Release Candidates
 
-### LifePilot
+These labs are being prepared for public release after README, documentation and security review:
 
-AWS-first personal administration assistant with serverless architecture, infrastructure documentation and practical cloud learning focus.
-
-Repository: [lifepilot](https://github.com/farooghyousefi/lifepilot)
-
-### Portfolio
-
-Personal portfolio website aligned with my current profile: Automation, Modern Workplace, Cloud and Enterprise IT experience.
-
-Website: [farooghyousefi.com](https://farooghyousefi.com)  
-Repository: [portfolio](https://github.com/farooghyousefi/portfolio)
-
-### BudgetUp
-
-Local-first private finance dashboard for tracking income, expenses, assets, debts and family budgets.
-
-Repository: [budget-app](https://github.com/farooghyousefi/budget-app)
+- Modern Workplace device onboarding automation lab
+- AWS/Python research platform with Docker and cloud-worker concepts
 
 ## Training
 
@@ -80,5 +92,3 @@ Current training focus: AWS, Linux, networking, automation, DevOps and portfolio
 - Website: [farooghyousefi.com](https://farooghyousefi.com)
 - LinkedIn: [linkedin.com/in/farooghyousefi](https://www.linkedin.com/in/farooghyousefi/)
 - GitHub: [github.com/farooghyousefi](https://github.com/farooghyousefi)
-
-Additional automation, Windows and cloud infrastructure labs are being prepared for public release after security and content review.
