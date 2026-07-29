@@ -6,6 +6,13 @@ I bring several years of Enterprise IT experience from regulated Modern Workplac
 
 ## Featured Public Projects
 
+### Flowdesk AWS Portfolio
+
+Public-safe AWS/Python research platform snapshot showing cloud-worker, Docker and data-pipeline concepts without private data, raw market data or secrets.
+
+- Repository: [flowdesk-aws-portfolio](https://github.com/farooghyousefi/flowdesk-aws-portfolio)
+- Focus: AWS, Python, Docker, S3-oriented worker design, data-pipeline safety, testable backend services
+
 ### Portfolio
 
 Professional portfolio website aligned with my current profile: Automation, Modern Workplace, Cloud and Enterprise IT experience.
@@ -78,7 +85,6 @@ Local-first private finance dashboard for tracking income, expenses, assets, deb
 These labs are being prepared for public release after README, documentation and security review:
 
 - Modern Workplace device onboarding automation lab
-- AWS/Python research platform with Docker and cloud-worker concepts
 
 ## Training
 
