@@ -1,38 +1,38 @@
 # Faroogh Yousefi
 
-**Enterprise IT to Cloud & DevOps.** Berlin.
+**Modern Workplace Engineer** · Intune · Microsoft 365 · Power Automate · AZ-104 · AWS SAA-C03 · Berlin
 
-For two years I helped operate a regulated Modern Workplace environment at ING with more than 4,000 users and 8,000 endpoints: Microsoft 365, Intune, Entra ID, Active Directory, ServiceNow. I automated recurring onboarding and offboarding processes with PowerShell and Power Automate.
+My path leads from IT support through Modern Workplace to designing processes. At ING-DiBa (regulated banking, more than 4,500 employees, more than 9,000 endpoints) I looked after the Berlin site on my own for almost a year, managed the device lifecycle with Intune, Autopilot and Jamf, and implemented joiner-mover-leaver processes with One Identity. I automated ServiceNow-related workflows with Power Automate. With certifications in Azure (AZ-104) and AWS (SAA-C03), I bring Modern Workplace and cloud together.
 
-I am now extending that foundation towards the cloud: a full-time AWS & DevOps Engineer programme (completing 11/2026) alongside a B.Sc. in Business Informatics at FernUniversitaet in Hagen. AWS Certified Solutions Architect - Associate is in preparation.
+## Projects
 
-I learn by building real things, not by following tutorials.
-
-## What I am working on
-
-| Project | What it does | Stack |
+| Project | What it shows | Stack |
 | --- | --- | --- |
-| [flowdesk-aws-portfolio](https://github.com/farooghyousefi/flowdesk-aws-portfolio) | Market data pipeline: 16 GB across 81 files, 960M+ events, idempotent ingestion with hash verification | AWS S3, Fargate, Docker, Python |
-| [lifepilot](https://github.com/farooghyousefi/lifepilot) | Serverless web app for personal administration and reminders | Next.js, Cognito, Lambda, DynamoDB, CI/CD |
-| [budget-app](https://github.com/farooghyousefi/budget-app) | Local-first finance dashboard for household budgets | JavaScript, PWA |
-| [portfolio](https://github.com/farooghyousefi/portfolio) | My portfolio site, trilingual including RTL | Next.js, Vercel |
+| [Flowdesk](https://github.com/farooghyousefi/flowdesk-aws-portfolio), own project on AWS (2026) | Python data pipeline: Docker container (ARM64) on AWS Fargate, Amazon S3 with SHA-256 verification and restart after interruption, IAM following least privilege, Parameter Store, CloudWatch | AWS, Docker, Python |
+| Cloud migration, IHK final project at BVG (2023) | Moved a .NET application (C#) to a REST interface (AceQL); prepared and tested a MySQL migration to a cloud server (Hetzner, Debian 11) and supported it into production with the IT team | C# / .NET, MySQL, Debian 11 |
 
-## Stack
+## Skills
 
-**Cloud** — AWS (S3, EC2, IAM, VPC, Lambda, ECS/Fargate, RDS, CloudWatch, CloudFormation), Azure fundamentals
+**Modern Workplace & endpoint management (practice)** — Microsoft 365, Microsoft Intune (MDM/UEM), Windows Autopilot, Jamf (macOS), iOS, Windows 11, compliance, device lifecycle, rollouts
 
-**DevOps** — Docker, Terraform, Kubernetes, Jenkins, GitHub Actions, CI/CD, Linux
+**Identity & access (practice)** — Active Directory, One Identity, IAM, MFA with Microsoft Authenticator and FIDO2/YubiKey, joiner-mover-leaver
 
-**Automation** — PowerShell, Python, Bash, Power Automate, n8n, REST APIs
+**ITSM & ticketing (practice)** — ServiceNow (incident, request, asset), Jira, Confluence, Azure DevOps Boards, SLA management, Microsoft Teams Rooms
 
-**Enterprise IT** — Microsoft 365, Intune, Entra ID, Active Directory, ServiceNow
+**Automation & AI (practice and own projects)** — Power Automate, SharePoint, n8n, AI-assisted process automation with Claude Code and Codex
 
-## How I work
+**Cloud & DevOps (certification, training, own projects)** — Azure (AZ-104), AWS (SAA-C03), Entra ID, Docker, Terraform, Kubernetes, Linux, Git/GitHub
 
-I care about systems that keep running, and about workflows that do not have to be repeated by hand every week. Coming from operations, I learned early that recoverability, traceability and cost matter more than elegant code.
+**Scripting (basics)** — PowerShell, Python, Bash
 
-For complex software parts I work with documentation and AI assistance. The architecture and the operational decisions in my projects are mine, and I can explain all of them.
+## Certifications and training
+
+- Microsoft Certified: Azure Administrator Associate (AZ-104), 10/2026
+- AWS Certified Solutions Architect – Associate (SAA-C03), 10/2026
+- AWS & DevOps Engineer, Clarusway: full-time programme, 1,080 hours, 05/2026 – 11/2026
+- IT specialist for application development (Fachinformatiker für Anwendungsentwicklung, IHK), 2021 – 2024
+- B.Sc. Business Informatics (Wirtschaftsinformatik), FernUniversität in Hagen, part-time since 10/2025
 
 ---
 
-[farooghyousefi.com](https://farooghyousefi.com) · [LinkedIn](https://www.linkedin.com/in/farooghyousefi/) · Berlin, open to remote
+[farooghyousefi.com](https://farooghyousefi.com) · [LinkedIn](https://www.linkedin.com/in/farooghyousefi/) · Berlin · available now, remote or on site in DACH
